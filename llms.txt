@@ -1,31 +1,36 @@
 # Espresso Schenke
 
-> Mobile Espressobar auf einem Lastenrad (Kaffee-Bike) für Events in Aachen und Umgebung. Inhaber: Philipp Denz.
-> Buchung unkompliziert per Telefon oder E-Mail – ein Anruf genügt, kein Hin und Her.
+> Mobile Kaffeebar auf einem Lastenrad (Kaffee-Bike) mit Barista für Veranstaltungen in Aachen und Umgebung. Inhaber: Philipp Denz. Anfragen per Telefon oder E-Mail.
 
 ## Kurzprofil
-- Angebot: Barista-Kaffee aus der Siebträgermaschine direkt vor Ort – Espresso, Cappuccino, Flat White, Latte, Iced Latte, Kakao, Tee
-- Anlässe: Hochzeiten, runde Geburtstage, Firmenfeiern und Messen, Sommerfeste, Märkte und Festivals
-- Einsatzgebiet: Aachen und Umgebung (StädteRegion Aachen und angrenzende Kreise)
-- Besonderheit: Cappuccino mit Aachener Streuselbrötchen („Öcher Klassiker“), auf Wunsch organisiert
-- Kapazität: ca. 50 Getränke pro Stunde (Espresso schneller, viele Cappuccini etwas langsamer)
-- Maschine: eingruppiger Dualboiler-Siebträger, voraussichtlich La Spaziale Dream
-- Kaffee: Mischung aus 70 % Arabica und 30 % Robusta; besondere Bohnenwünsche möglich
-- Wasser und Becher inklusive, Barista ist dabei
+- Angebot: Kaffeespezialitäten aus der Siebträgermaschine, frisch vor den Gästen zubereitet, immer mit Barista
+- Anlässe: Firmenevents, Messen, Hochzeiten, Familienfeiern wie Geburtstag, Taufe, Jubiläum oder Richtfest
+- Einsatzgebiet: Aachen und Umgebung bis 30 km zum Festpreis, Messen auf Anfrage bis etwa 100 km
+- Platzbedarf: ca. 1,5 × 2,5 Meter und eine Steckdose; Wasser ist an Bord, ein Wasseranschluss ist nicht nötig
+- Inklusive: Barista, Kaffee, Becher, Anfahrt, Auf- und Abbau
+- Getränke: Espresso, Espresso Macchiato, Cappuccino, Flat White, Latte, Latte Macchiato, Café Crema, Americano, Cortado, Iced Latte, Chai Latte, Kakao, Tee; auf Anfrage Filterkaffee, Limonaden, Softgetränke
+- Milch: normale Milch, Hafermilch, auf Wunsch laktosefrei
+- Auf Wunsch: Streuselbrötchen und Gebäck, kleines Catering, Sektempfang, Logo auf Bechern und Bike
 
-## Pakete (Preise auf Anfrage)
-- Kleines Fest: bis ca. 50 Gäste, 1 Barista
-- Großes Event: bis ca. 200 Gäste, 2 Baristas
-- Coffee Pop-up für Firmen: regelmäßiger Kaffee-Termin, wöchentlich oder alle 2 Wochen, ca. 1 Stunde oder länger, für Mitarbeitende subventioniert
-- Außerdem: Catering und Sektempfang, Kaffee-Bike ohne Inhalt mieten, Siebträgermaschinen mieten
+## Preise (Endpreise bis 30 km um Aachen, keine Umsatzsteuer nach § 19 UStG)
+- 100 € einmalig für Anfahrt, Aufbau und Abbau
+- 95 € pro Stunde für das Kaffee-Bike mit Barista
+- 150 € für bis zu 100 Getränke, danach 1,60 € pro Getränk
+- Beispiele mit bis zu 100 Getränken: 2 Stunden 440 €, 3 Stunden 535 €, 4 Stunden 630 €
+- Messe: 1.090 € pro Messetag mit bis zu acht Stunden Barista-Service und bis zu 200 Getränken
+- Coffee Pop-up (regelmäßiger Termin in Firmen): Preis auf Anfrage
 
 ## Kontakt
 - Telefon: +49 160 1104239
 - E-Mail: info@espresso-schenke.de
 - Instagram: https://www.instagram.com/espressoschenke/
-- Website: https://www.espresso-schenke.de/
 
 ## Seiten
-- [Startseite](https://www.espresso-schenke.de/): Angebot, Ablauf, Pakete, Kontakt
+- [Startseite](https://www.espresso-schenke.de/): Überblick über das Kaffee-Bike
+- [Firmenevents](https://www.espresso-schenke.de/firmenevents.html): Sommerfest, Jubiläum, Eröffnung und Coffee Pop-up
+- [Messecatering](https://www.espresso-schenke.de/messecatering.html): Tagespauschale für den Messestand
+- [Hochzeiten](https://www.espresso-schenke.de/hochzeiten.html): Kaffee zum Empfang, zur Torte oder nach dem Essen
+- [Familienfeiern](https://www.espresso-schenke.de/familienfeiern.html): Geburtstag, Taufe, Jubiläum, Richtfest
+- [Preise](https://www.espresso-schenke.de/preise.html): Berechnung, Beispiel und Getränkekarte
 - [Impressum](https://www.espresso-schenke.de/impressum.html)
 - [Datenschutzerklärung](https://www.espresso-schenke.de/datenschutz.html)

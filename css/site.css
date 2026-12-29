@@ -1,0 +1,415 @@
+/* Espresso Schenke – nach dem Figma-Design (Laptop, 1440 px) */
+:root{
+  --papier:#fffdf9; --creme:#faf5ec; --sand:#f4f1e9; --linie:#e8e0d7;
+  --tinte:#292723; --braun:#684c33;
+  --titel:"Manrope",system-ui,sans-serif; --text:"DM Sans",system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--papier);color:var(--tinte);font:400 19px/1.45 var(--text);-webkit-font-smoothing:antialiased;overflow-x:clip}
+img,svg{display:block}
+p{text-wrap:pretty}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{font-family:var(--titel);font-weight:500;line-height:1.07;letter-spacing:-.041em;text-wrap:balance}
+:focus-visible{outline:2px solid var(--braun);outline-offset:4px}
+.u{color:var(--braun);font-weight:500;text-decoration:underline;text-underline-offset:.18em;text-decoration-thickness:1px}
+.u:hover{text-decoration-thickness:2px}
+.dunkel{color:#000}
+.zeile{color:var(--braun);font-size:12px;font-weight:500;line-height:1.51;letter-spacing:.16em;text-transform:uppercase}
+.klein{color:var(--braun);font-size:14px}
+.satz{width:min(1184px,100% - 160px);margin-inline:auto}
+
+/* Navigation und Fußzeile */
+.nav{height:79px;padding:0 60px;display:flex;align-items:center;justify-content:space-between;position:relative}
+.nav::after,.fuss::before{content:"";position:absolute;left:60px;right:60px;height:1px;background:var(--linie)}
+.nav::after{bottom:0}.fuss::before{top:0}
+.nav .logo img{width:119px;height:auto}
+.nav nav{display:flex;gap:32px;font-size:14px;font-weight:500}
+.nav nav a:hover,.nav nav a[aria-current]{color:var(--braun);text-decoration:underline;text-underline-offset:.18em;text-decoration-thickness:1px}
+.nav .menue{display:none}
+.nav .tel{color:var(--braun);font-size:16px;font-weight:500}
+.fuss{height:76px;padding:0 60px;display:flex;align-items:center;justify-content:space-between;position:relative;font-size:14px}
+.fuss .logo img{width:101px;height:auto}
+.fuss div{display:flex;gap:29px}
+
+/* Startseite */
+.start{position:relative;height:752px;background:var(--creme);overflow:hidden}
+.start .skyline{position:absolute;left:-72px;top:156px;width:845px;height:auto;opacity:.72}
+.start .bike{position:absolute;left:0;top:26px;width:805px;height:auto}
+.start .wort{position:absolute;top:218px;left:46.8%;right:0;text-align:center}
+.start h1{font-size:64px;line-height:1.05;text-transform:uppercase;margin:17px 0 16px;white-space:nowrap}
+.start p.u-text{max-width:503px;margin-inline:auto}
+.start .wege{margin-top:19px;display:flex;justify-content:center;gap:40px;font-size:16px}
+.mitte{text-align:center;padding:70px 0 72px}
+.mitte h2{font-size:42px;margin:17px 0 32px}
+.mitte p:not(.zeile){text-wrap:balance;width:730px;margin-inline:auto;font-size:18px;line-height:1.58}
+.halb{display:grid;grid-template-columns:1fr 1fr;background:var(--sand);min-height:526px}
+.halb.hoch{min-height:660px}
+.halb.popup{grid-template-columns:1fr 480px;gap:90px;align-items:center;min-height:0;padding:76px max(60px,calc(50% - 510px))}
+.halb.popup .wort{padding:0}
+.halb.popup>img{height:auto;min-height:0}
+.halb .wort{align-self:center;padding:56px 40px 56px max(60px,calc(100% - 578px))}
+.halb h2{font-size:52px;letter-spacing:-.0465em;margin:16px 0 32px}
+.halb p{max-width:440px;line-height:1.51}
+.halb p+p{margin-top:16px}
+.halb .notiz{color:var(--braun);font-size:15px;font-weight:500;line-height:1.57}
+.halb>img{width:100%;height:0;min-height:100%;object-fit:cover}
+.bildtext{display:grid;grid-template-columns:456px 1fr;gap:137px;align-items:center;width:min(1032px,100% - 160px);margin-inline:auto;padding:61px 0 62px}
+.bildtext picture{display:contents}
+.bildtext source{display:none}
+.bildtext img{grid-area:1/1}
+.bildtext>div{grid-area:1/2}
+.bildtext img{width:456px;height:437px;object-fit:cover}
+.bildtext h2{font-size:50px;line-height:1.1;letter-spacing:-.0465em;margin:16px 0 24px}
+.bildtext p{max-width:425px;line-height:1.51}
+.bildtext p+p{margin-top:14px}
+.ruf{background:var(--sand);text-align:center;padding:64px 0 82px}
+.ruf h2{font-size:63px;line-height:1.06;letter-spacing:-.045em;margin:17px 0 25px}
+.ruf p{width:562px;margin-inline:auto}
+.ruf .wege,.anfrage .wege{display:flex;justify-content:center;gap:48px;font-size:17px;font-weight:500;color:#000}
+.ruf .wege{margin-top:31px}
+.wege a:not(.u):hover{color:var(--braun);text-decoration:underline;text-underline-offset:.18em;text-decoration-thickness:1px}
+
+/* Unterseiten */
+.auftakt{display:grid;background:var(--creme);overflow:hidden}
+.auftakt .wort{align-self:center;padding:40px 60px 40px 94px}
+.auftakt h1{font-size:60px;margin:18px 0}
+.auftakt .wort p:not(.zeile){max-width:470px}
+.auftakt .termin{display:inline-block;margin-top:28px;font-size:17px}
+.auftakt .bild{width:100%;height:100%;min-height:0;object-fit:cover}
+.firma{grid-template-columns:42.7% 1fr;height:548px}
+.firma{grid-template-columns:42.7% 1fr;height:660px}
+.firma h1{font-size:72px}
+.messekopf{background:var(--creme);padding:104px 0 96px}
+.messekopf>*{width:min(1032px,100% - 160px);margin-inline:auto}
+.messekopf h1{font-size:92px;line-height:1.02;letter-spacing:-.05em}
+.messekopf p{padding-left:228px;margin-top:44px;font-size:20px;line-height:1.55}
+.hochzeit{grid-template-columns:1fr 55%;height:660px}
+.hochzeit h1{font-size:66px}
+.familie{grid-template-columns:1fr 690px;height:780px}
+.familie .wort{padding-left:max(94px,calc((100vw - 1184px)/2));padding-right:56px}
+.familie h1{font-size:54px;margin:18px 0 28px}
+.familie .wort p:not(.zeile){max-width:560px}
+.familie .wort p+p{margin-top:14px}
+.leistung{display:grid;grid-template-columns:1fr 1px 361px;align-items:center;padding:65px 0}
+.leistung>i{background:var(--linie);height:100%;min-height:152px}
+.leistung .links{padding-right:60px}
+.leistung h2{font-size:41px;margin:14px 0}
+.leistung .links p:not(.zeile){max-width:610px}
+.leistung .links .ort{font-size:16px;margin-top:14px}
+.leistung .preis{padding-left:65px}
+.leistung .betrag{font-size:18px;line-height:1.4;margin-top:8px}
+.leistung .betrag b{font:500 25px/1.3 var(--titel);letter-spacing:-.03em;margin-right:3px}
+.leistung .klein{margin-top:14px}
+.leistung .u{font-size:16px;display:inline-block;margin-top:12px}
+.fliess{width:804px;margin-inline:auto;padding:60px 0 62px;font-size:20px;line-height:1.55}
+.fliess p+p{margin-top:19px}
+.fliess .klein{font-size:14px;line-height:1.45}
+.fliess b{font-weight:500}
+.leistung.oben{padding-top:64px}
+.leistung.oben h2{margin:20px 0 24px}
+.breit{width:100%;height:560px;object-fit:cover;object-position:50% 62%}
+.anfrage{background:var(--sand);text-align:center;padding:54px 0 56px}
+.anfrage h2{font-size:42px;margin:14px 0}
+.anfrage p:not(.zeile){font-size:17px}
+.anfrage .wege{margin-top:21px}
+
+/* Preise */
+.preise{position:relative;background:var(--creme);height:640px;z-index:1}
+.preise .bike{position:absolute;left:0;top:44px;width:760px;height:auto}
+.preise .wort{position:absolute;left:max(760px,53%);top:50%;transform:translateY(-50%);right:60px;max-width:600px}
+.preise h1{font-size:60px;margin:14px 0 30px}
+.preise dl{display:grid;grid-template-columns:auto 1fr;column-gap:24px;row-gap:14px;align-items:baseline}
+.preise dt{font:500 30px/1.2 var(--titel);letter-spacing:-.04em;text-align:right;white-space:nowrap}
+.preise .klein{margin-top:26px;max-width:470px}
+.handy{display:none}
+.stunden{text-align:center;padding:128px 0 84px}
+.stunden h2{font-size:32px}
+.stunden .summe{font-size:19px}
+.stunden .summe b{font-weight:500}
+.garantie{display:grid;grid-template-columns:420px 1fr;gap:60px;align-items:start;padding:0 0 110px}
+.garantie h2{font-size:42px}
+.garantie p{max-width:690px;font-size:20px;line-height:1.55}
+.garantie p+p{margin-top:16px}
+.garantie .klein{font-size:14px}
+.stunden .dauer{display:flex;justify-content:center;gap:6px;margin:10px 0 14px}
+.stunden button{all:unset;box-sizing:border-box;position:relative;cursor:pointer;padding:15px 24px 16px;font:500 24px/1.1 var(--titel);letter-spacing:-.035em;color:var(--braun);white-space:nowrap;transition:color .2s}
+.stunden button svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.stunden button path{fill:none;stroke:var(--tinte);stroke-width:2.6;stroke-linecap:round;vector-effect:non-scaling-stroke;stroke-dasharray:1;stroke-dashoffset:1;opacity:0}
+.stunden button:hover path{stroke:#c9b59f;stroke-dashoffset:0;opacity:1}
+.stunden button[aria-pressed=true]{color:var(--tinte)}
+.stunden button[aria-pressed=true] path{stroke:var(--tinte);stroke-dashoffset:0;opacity:1;transition:stroke-dashoffset .55s cubic-bezier(.5,0,.2,1)}
+.stunden button:focus-visible{outline:2px solid var(--braun);outline-offset:2px}
+.karte{background:#1b110d url("../images/kaffeeseide.webp") center/cover;color:#fbf3e8}
+.karte .satz{display:grid;grid-template-columns:420px 1fr;gap:60px;align-items:start;padding:92px 0 96px}
+.karte h2{font-size:64px;line-height:1.04;letter-spacing:-.05em}
+.karte ul{list-style:none;padding:0;columns:2;column-gap:40px;font:500 34px/1.2 var(--titel);letter-spacing:-.04em;margin-top:6px}
+.karte li{break-inside:avoid;padding-bottom:13px}
+.karte .milch{grid-column:2;margin-top:-22px;font-size:18px;color:#d9c3ab}
+.karte small{display:inline-block;font:400 15px/1 var(--text);letter-spacing:0;color:#d9c3ab;margin-left:8px;white-space:nowrap}
+.extra{padding:104px 0 108px}
+.extra p{max-width:1010px;font-size:26px;line-height:1.5}
+.extra h2{font-size:42px;margin-bottom:22px}
+
+/* Rechtliches und Quellen */
+.recht{padding:74px 0 90px;font-size:17px;line-height:1.5}
+.recht.fehler{min-height:56vh}
+.recht h1{font-size:65px;margin:13px 0}
+.recht .kopf{padding-bottom:33px;border-bottom:1px solid var(--linie);margin-bottom:33px}
+.recht .kopf p{max-width:800px}
+.recht .inhalt{max-width:760px}
+.recht .inhalt h2{font-size:28px;line-height:1.13;letter-spacing:-.03em;margin:34px 0 8px;scroll-margin-top:24px}
+.recht .inhalt h2:first-child{margin-top:0}
+.recht .inhalt p+p,.recht .inhalt ul+p{margin-top:12px}
+.recht .inhalt ul{padding-left:20px;margin-top:10px}
+.recht .inhalt li{margin-bottom:4px}
+.recht .inhalt a{color:var(--braun);font-weight:500;text-decoration:underline;text-underline-offset:.18em;text-decoration-thickness:1px;overflow-wrap:anywhere}
+.recht .zurueck{display:inline-block;margin-top:40px;font-size:16px}
+
+/* Kontakt: immer sichtbar */
+.kontakt{position:fixed;right:24px;top:calc(50% + 103px);z-index:5;width:116px;height:44px;border:0;border-radius:10px;background:var(--braun);color:var(--papier);font:500 15px/1 var(--text);cursor:pointer;white-space:pre}
+.kontakt:hover{background:#573e29}
+dialog{margin:auto;width:456px;padding:0;border:0;border-radius:18px;background:var(--papier);color:var(--tinte);box-shadow:0 18px 48px #291f173d;overflow:hidden}
+dialog:focus-visible{outline:none}
+dialog::backdrop{background:#29211c4a}
+dialog .innen{position:relative;width:456px;padding:25px 31px 40px;transform-origin:0 0}
+dialog .marke{position:absolute;inset:0;display:grid;place-items:center;color:var(--papier);font:500 15px/1 var(--text);white-space:pre;opacity:0;pointer-events:none}
+dialog .zeile{font-size:11px;letter-spacing:.12em}
+dialog h2{font-size:45px;line-height:1.06;margin:8px 0 18px}
+dialog a{display:block;border-top:1px solid #d7cbb9;padding:11px 0 12px;font-size:18px;font-weight:500;color:#000}
+dialog a span{display:block;color:var(--braun);font-size:11px;letter-spacing:.09em;text-transform:uppercase;margin-bottom:2px}
+dialog a:hover{color:var(--braun)}
+dialog button{position:absolute;right:31px;top:29px;width:88px;height:40px;border:0;border-radius:8px;background:var(--sand);color:var(--braun);font:500 14px var(--text);cursor:pointer}
+
+/* Sanftes Erscheinen beim Scrollen */
+@media (prefers-reduced-motion:no-preference){
+  .bewegt .da{opacity:0;transform:translateY(18px);transition:opacity .8s ease,transform .8s ease}
+  .bewegt .da.an{opacity:1;transform:none}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.nav nav,.nav::before,.nav .menue i{transition:none!important}}
+
+/* Schmalere Laptops: gleiches Layout, im Ganzen kleiner */
+@media (max-width:1439px){html{zoom:.945}}
+@media (max-width:1359px){html{zoom:.885}}
+@media (max-width:1274px){html{zoom:.8}}
+@media (max-width:1150px){html{zoom:.77}}
+
+/* iPad */
+@media (min-width:740px) and (max-width:1100px){
+  html{zoom:1}
+  body{font-size:17px;line-height:1.48}
+  .satz{width:auto;margin-inline:40px}
+  .nav,.fuss{padding:0 40px}
+  .nav::after,.fuss::before{left:40px;right:40px}
+  .nav .logo img{width:108px}
+  .nav nav{gap:min(2.5vw,28px);font-size:min(1.75vw,15px)}
+  .nav nav a{padding:12px 0}
+  .nav .tel{display:none}
+  .fuss{height:88px;padding-right:170px}
+
+  .start{height:52.2vw}
+  .start .skyline{left:-5vw;top:10.8vw;width:58.7vw;clip-path:inset(0 5.8% 0 0)}
+  .start .bike{top:1.8vw;width:55.9vw}
+  .start .wort{top:14vw;padding-right:24px}
+  .start h1{font-size:4.4vw;margin:12px 0}
+  .start p.u-text{max-width:340px}
+  .start .wege{gap:28px;margin-top:12px}
+  .start .wege a{padding:8px 0}
+  .mitte{padding:64px 40px}
+  .mitte h2{font-size:38px;margin:14px 0 22px}
+  .mitte p:not(.zeile){width:min(650px,100%);font-size:17px}
+  .halb{min-height:50vw}
+  .halb .wort{padding:44px 36px 44px 40px}
+  .halb h2{font-size:min(4.1vw,44px);margin:12px 0 20px}
+  .halb.popup{grid-template-columns:1fr 42%;gap:5.5vw;padding:60px 40px}
+  .bildtext{grid-template-columns:1fr 1fr;gap:6.5vw;width:auto;margin-inline:40px;padding:56px 0}
+  .bildtext img{width:100%;height:auto}
+  .bildtext h2{font-size:min(4.6vw,48px);margin:12px 0 16px}
+  .ruf h2{font-size:54px;margin:14px 0 18px}
+  .ruf .wege a,.anfrage .wege a{padding:8px 0}
+
+  .auftakt .wort,.familie .wort{padding:36px 36px 36px 40px}
+  .auftakt .termin{margin-top:18px;padding:6px 0}
+  .firma{height:56vw}
+  .firma h1{font-size:5.2vw}
+  .hochzeit{grid-template-columns:1fr 54%;height:56vw}
+  .hochzeit h1{font-size:4.6vw}
+  .familie{grid-template-columns:1fr 54%;height:auto;min-height:60vw}
+  .familie .wort{padding:28px 26px 28px 40px}
+  .familie .wort p:not(.zeile){font-size:clamp(15px,1.95vw,17px)}
+  .familie .bild{height:0;min-height:100%}
+  .familie h1{font-size:4.1vw;margin:10px 0 14px}
+  .messekopf{padding:72px 40px 64px}
+  .messekopf>*{width:auto}
+  .messekopf h1{font-size:8vw}
+  .messekopf p{padding-left:16%;margin-top:32px;font-size:18px}
+  .breit{height:46vw}
+  .fliess{width:min(720px,100% - 80px);padding:54px 0;font-size:18px}
+  .leistung{grid-template-columns:1fr 1px 250px;padding:56px 0}
+  .leistung.oben{padding-top:44px}
+  .leistung .links{padding-right:36px}
+  .leistung .preis{padding-left:36px}
+  .leistung h2{font-size:35px}
+
+  .preise{height:max(46vw,430px)}
+  .preise .bike{top:2.6vw;width:53vw}
+  .preise .wort{left:54%;right:36px}
+  .preise h1{font-size:min(5.6vw,56px);margin:10px 0 20px}
+  .preise dl{column-gap:18px;row-gap:10px}
+  .preise dt{font-size:26px}
+  .preise .klein{margin-top:18px}
+  .stunden{padding:88px 40px 68px}
+  .stunden .summe{font-size:18px}
+  .garantie{grid-template-columns:27% 1fr;gap:44px;padding-bottom:76px}
+  .garantie h2,.extra h2{font-size:35px}
+  .garantie p{font-size:18px}
+  .garantie .klein{font-size:14px}
+  .karte .satz{grid-template-columns:27% 1fr;gap:44px;padding:68px 0 62px}
+  .karte h2{font-size:min(5.8vw,58px)}
+  .karte .milch{font-size:17px}
+  .karte ul{column-gap:28px;font-size:min(3vw,31px)}
+  .karte small{font-size:13px}
+  .extra{padding:72px 0 76px}
+  .extra p{font-size:21px}
+  .recht{padding:60px 0 72px}
+  .recht h1{font-size:54px}
+
+  .kontakt{top:auto;bottom:calc(22px + env(safe-area-inset-bottom));height:48px;box-shadow:0 6px 20px #291f1733}
+}
+
+/* Handy */
+@media (max-width:739px){
+  html{zoom:1}
+  body{font-size:17px;line-height:1.5}
+  .satz{width:auto;margin-inline:24px}
+  .zeile{font-size:11px}
+
+  .nav{height:64px;padding:0 24px;z-index:4;background:var(--papier)}
+  .nav::after{left:24px;right:24px}
+  .nav .logo img{width:104px}
+  .nav .tel{display:none}
+  .nav .menue{display:block;position:relative;z-index:2;width:48px;height:48px;margin-right:-11px;padding:0;border:0;background:none;cursor:pointer}
+  .nav .menue i{position:absolute;left:11px;width:26px;height:2px;background:var(--tinte);transition:transform .35s cubic-bezier(.32,.72,0,1),opacity .2s}
+  .nav .menue i:nth-child(1){top:15px}
+  .nav .menue i:nth-child(2){top:23px}
+  .nav .menue i:nth-child(3){top:31px}
+  .nav.offen .menue i:nth-child(1){transform:translateY(8px) rotate(45deg)}
+  .nav.offen .menue i:nth-child(2){opacity:0}
+  .nav.offen .menue i:nth-child(3){transform:translateY(-8px) rotate(-45deg)}
+  .nav.offen{z-index:8}
+  .nav::before{content:"";position:fixed;inset:0;background:#29211c66;opacity:0;visibility:hidden;transition:opacity .4s,visibility .4s}
+  .nav.offen::before{opacity:1;visibility:visible}
+  .nav nav{position:fixed;z-index:1;left:0;top:0;bottom:0;width:min(80vw,340px);display:flex;flex-direction:column;gap:4px;padding:92px 28px 32px;overflow-y:auto;background:var(--papier);box-shadow:12px 0 48px #291f1729;font:500 30px/1.2 var(--titel);letter-spacing:-.04em;visibility:hidden;transform:translateX(-105%);transition:transform .45s cubic-bezier(.32,.72,0,1),visibility .45s}
+  .nav nav a{padding:10px 0}
+  .nav.offen nav{visibility:visible;transform:none}
+  .menue-offen{overflow:hidden}
+  .fuss{height:auto;padding:26px 24px 92px;flex-direction:column;align-items:flex-start;gap:18px;font-size:15px}
+  .fuss::before{left:24px;right:24px}
+  .fuss div{gap:22px}
+
+  .start{height:auto;padding-bottom:48px}
+  .start .bike{position:static;width:100%;margin-top:3vw}
+  .start .skyline{left:-9vw;top:19.2vw;width:105vw}
+  .start .bike,.start .wort{position:relative;top:auto;left:auto}
+  .start .wort{padding:4px 24px 0}
+  .start h1{font-size:min(9.3vw,54px);margin:10px 0 12px}
+  .start .wege{gap:32px;margin-top:12px;font-size:17px}
+  .start .wege a{padding:8px 0}
+
+  .auftakt:not(.messekopf),section.aufbild{display:grid;grid-template:1fr auto auto 0/24px 1fr 24px;gap:0;width:auto;height:auto;margin:0;padding:0 0 44px;background:var(--papier)}
+  .auftakt .wort,.aufbild>div{display:contents}
+  .auftakt .wort>*,.aufbild>div>*{grid-column:2;z-index:2}
+  .auftakt::after,.aufbild::after{content:"";z-index:1;grid-area:1/1/5/4;background:linear-gradient(#1c120b00 40%,#1c120bd9 84%)}
+  .auftakt .zeile,.aufbild .zeile{grid-row:2;margin:0;color:#f1e4d3}
+  .auftakt h1,.familie h1,section.aufbild h2{grid-row:3;margin:10px 0 26px;font-size:min(8.6vw,58px);color:var(--papier)}
+  .mitte{padding:56px 24px}
+  .mitte h2{font-size:33px;margin:12px 0 20px}
+  .mitte p:not(.zeile){width:auto;font-size:17px;text-wrap:pretty}
+
+  .halb{grid-template-columns:1fr;min-height:0}
+  .halb.popup{grid-template-columns:1fr;gap:34px;padding:52px 24px 56px}
+  .halb.hoch{min-height:0}
+  .halb .wort{padding:52px 24px 44px}
+  .halb h2{font-size:min(9.2vw,44px);margin:12px 0 20px}
+  .halb p{max-width:560px}
+  .halb>img{height:auto;min-height:0;order:-1}
+  .halb.popup>img{order:0;width:74%;margin-inline:auto}
+  .bildtext{grid-template-columns:1fr;gap:32px;width:auto;margin-inline:24px;padding:52px 0 56px}
+  .bildtext img{width:100%;height:auto}
+  .bildtext h2{font-size:min(9.2vw,44px);margin:12px 0 16px}
+  section.aufbild img{grid-area:1/1/5/4;width:100%;height:auto;min-height:0;aspect-ratio:4/5;max-height:620px;object-fit:cover}
+  section.aufbild{align-items:stretch}
+  .bewegt .aufbild .da{opacity:1;transform:none}
+  section.aufbild.oben{grid-template-rows:20px auto auto 1fr;padding-bottom:0}
+  section.aufbild.oben h2{margin-bottom:12px}
+  section.aufbild.oben>div>p:not(.zeile){grid-row:4;margin:0;font-size:min(4.1vw,17px);color:var(--papier)}
+  section.aufbild.oben img{aspect-ratio:631/1155;max-height:none}
+  section.aufbild.oben::after{background:linear-gradient(#1c120b8c,#1c120b00 34%)}
+  .aufbild>div>p:not(.zeile){max-width:none;margin-top:26px}
+  .aufbild>div>p.notiz{margin-top:12px}
+  .ruf,.anfrage{padding:54px 24px 56px}
+  .ruf h2,.anfrage h2{font-size:min(9.4vw,46px);margin:12px 0 14px}
+  .ruf p{width:auto}
+  .ruf .wege,.anfrage .wege{flex-direction:column;align-items:center;gap:4px;margin-top:18px;font-size:19px}
+  .ruf .wege a,.anfrage .wege a{padding:8px 0}
+
+  .auftakt .bild{grid-area:1/1/5/4;height:auto;aspect-ratio:3/4;max-height:620px}
+  .auftakt .wort p:not(.zeile){max-width:none;margin:28px 0 0}
+  .auftakt .wort p+p:not(.zeile){margin-top:14px}
+  .auftakt .termin{justify-self:start;margin-top:14px;padding:6px 0}
+  .messekopf{padding:52px 24px 48px}
+  .messekopf>*{width:auto}
+  .messekopf h1{font-size:min(11.4vw,60px);line-height:1.04}
+  .messekopf p{padding-left:0;margin-top:24px;font-size:17px}
+  .breit{height:auto}
+  .fliess{width:auto;margin-inline:24px;padding:48px 0;font-size:17px}
+  .leistung{grid-template-columns:1fr;padding:52px 0 54px}
+  .leistung.oben{padding-top:28px}
+  .leistung .links{padding-right:0}
+  .leistung h2{font-size:33px;margin:12px 0}
+  .leistung>i{height:1px;min-height:0;margin:30px 0 26px}
+  .leistung .preis{padding-left:0}
+
+  .preise,.stunden{background:var(--creme)}
+  .preise{height:auto}
+  .preise .bike,.preise dl,.preise .klein:not(.handy),.stunden .summe{display:none}
+  .preise .wort{position:static;transform:none;padding:44px 24px 0}
+  .preise h1{font-size:min(12vw,58px);margin:10px 0 16px}
+  .preise .handy,.stunden .handy{display:block}
+  .stunden{padding:18px 24px 50px;text-align:left}
+  .stunden .dauer,.stunden h2{display:none}
+  .stunden .posten{display:table;width:min(100%,290px);border-collapse:collapse;font-size:15px;line-height:1.35}
+  .posten th,.posten td{padding:9px 0;border-bottom:1px solid #ddd0c1;vertical-align:baseline;text-align:left}
+  .posten tr:last-child>*{border-bottom:0}
+  .posten th{padding-right:20px;font-weight:500}
+  .posten small{display:block;font-size:13px;font-weight:400;color:var(--braun)}
+  .posten td{text-align:right;font:500 19px/1.2 var(--titel);letter-spacing:-.03em;white-space:nowrap}
+  .stunden .posten~p.handy{margin-top:14px}
+  .beispiel{margin:26px 0 24px;padding-top:20px;border-top:2px solid var(--tinte);font-size:15px}
+  .beispiel .reihe{display:flex;justify-content:space-between;margin-top:12px;font:500 min(4.9vw,24px)/1.2 var(--titel);letter-spacing:-.04em;white-space:nowrap}
+  .beispiel b{font-weight:700}
+  .beispiel i{font-style:normal;font-weight:400;color:var(--braun)}
+  .beispiel small{display:block;margin-top:4px;font:400 min(3.3vw,14px)/1.3 var(--text);letter-spacing:0;color:var(--braun)}
+  .garantie{padding-top:56px}
+  .garantie{grid-template-columns:1fr;gap:18px;padding-bottom:58px}
+  .garantie h2,.extra h2{font-size:33px}
+  .garantie p{font-size:17px}
+  .karte .satz{grid-template-columns:1fr;gap:26px;padding:54px 0 50px}
+  .karte h2{font-size:min(12vw,58px)}
+  .karte .milch{grid-column:1;margin-top:0;font-size:16px}
+  .karte ul{column-gap:14px;font-size:min(4.5vw,26px)}
+  .karte small{display:block;margin:4px 0 0;font-size:13px}
+  .extra{padding:54px 0 58px}
+  .extra h2{margin-bottom:14px}
+  .extra p{font-size:19px}
+
+  .recht{padding:44px 0 56px;font-size:16px}
+  .recht h1{font-size:min(8.8vw,54px)}
+  .recht .inhalt h2{font-size:24px}
+
+  .kontakt{top:auto;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));height:48px;box-shadow:0 6px 20px #291f1733}
+  dialog{width:min(456px,100vw - 32px)}
+  dialog .innen{width:min(456px,100vw - 32px);padding:24px 24px 32px}
+  dialog h2{font-size:38px}
+  dialog button{right:24px;top:24px;height:44px}
+}

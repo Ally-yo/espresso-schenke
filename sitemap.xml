@@ -2,17 +2,34 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.espresso-schenke.de/</loc>
-    <lastmod>2026-10-25</lastmod>
-    <priority>1.0</priority>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://www.espresso-schenke.de/firmenevents.html</loc>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://www.espresso-schenke.de/messecatering.html</loc>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://www.espresso-schenke.de/hochzeiten.html</loc>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://www.espresso-schenke.de/familienfeiern.html</loc>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://www.espresso-schenke.de/preise.html</loc>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://www.espresso-schenke.de/impressum.html</loc>
-    <lastmod>2026-10-25</lastmod>
-    <priority>0.2</priority>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://www.espresso-schenke.de/datenschutz.html</loc>
-    <lastmod>2026-10-25</lastmod>
-    <priority>0.2</priority>
+    <lastmod>2026-12-29</lastmod>
   </url>
 </urlset>
