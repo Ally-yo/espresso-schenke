@@ -29,7 +29,7 @@ sitemap.xml  robots.txt  llms.txt  site.webmanifest  Favicons
 
 - Ein HTML für alle Geräte. In `css/site.css`: Laptop ist die Basis, iPad 740–1100 px, Handy bis 739 px (am Ende).
 - Kopf, Fuß und Kontaktfenster stehen in jeder HTML-Datei einzeln: Änderungen überall machen.
-- CSS und JS sind mit `?v=2` eingebunden. Nach jeder Änderung an `css/` oder `js/` die Zahl in allen HTML-Dateien
+- CSS und JS sind mit `?v=3` eingebunden. Nach jeder Änderung an `css/` oder `js/` die Zahl in allen HTML-Dateien
   erhöhen, sonst nutzen Browser bis zu 10 Minuten die alte Datei (GitHub Pages) und Knöpfe funktionieren nicht.
 - Auf `preise.html` hat das Handy eine eigene Preisliste (`.handy`): Preise dort mit ändern.
 
