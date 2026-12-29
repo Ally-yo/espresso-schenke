@@ -4,7 +4,12 @@
   const fenster = document.querySelector('dialog'), knopf = document.querySelector('.kontakt');
   const innen = fenster.querySelector('.innen'), marke = fenster.querySelector('.marke');
   const ruhig = matchMedia('(prefers-reduced-motion:reduce)');
-  let laeuft = [], zu = false;
+  let laeuft = [], zu = false, nochmal = false, offenSeit = 0;
+
+  // Der Rahmen um den Button gilt nur für die Tastatur, nicht nach Tippen oder Mausklick.
+  const wurzel = document.documentElement;
+  addEventListener('pointerdown', () => wurzel.classList.add('zeiger'), true);
+  addEventListener('keydown', () => wurzel.classList.remove('zeiger'), true);
 
   const bewege = (auf) => {
     // Bei verkleinerter Seite (zoom) liefert der Browser Bildschirmmaße, CSS braucht Seitenmaße.
@@ -26,29 +31,43 @@
                         : [{ opacity: 0 }, { opacity: 0, offset: .6 }, { opacity: 1 }], { duration: zeit.duration, fill: 'both' }),
       fenster.animate(reihe({ backgroundColor: '#29211c00' }, { backgroundColor: '#29211c4a' }), { duration: zeit.duration, fill: 'both', pseudoElement: '::backdrop' }),
     ];
-    return Promise.all(laeuft.map(a => a.finished));
+    // Hängt eine Animation (z. B. Tab im Hintergrund), geht es nach kurzer Zeit trotzdem weiter.
+    return Promise.race([Promise.all(laeuft.map(a => a.finished)), new Promise(ok => setTimeout(ok, zeit.duration + 200))]);
   };
   const fertig = () => { laeuft.forEach(a => a.cancel()); laeuft = []; };
+  const ohneBewegung = () => [fenster, innen, marke].forEach(el => el.getAnimations().forEach(a => a.cancel()));
 
   const oeffnen = () => {
     if (fenster.open) return;
     fenster.showModal();
+    offenSeit = performance.now();
     if (ruhig.matches) return;
-    const lauf = bewege(true);
+    let lauf;
+    try { lauf = bewege(true); } catch { return ohneBewegung(); }
+    const meine = laeuft;
     knopf.style.visibility = 'hidden';
-    lauf.then(() => { if (!zu) fertig(); }, () => {});
+    lauf.then(() => { if (!zu && laeuft === meine) fertig(); }, () => {});
   };
   const schliessen = () => {
     if (!fenster.open || zu) return;
-    const ende = () => { fenster.close(); fertig(); knopf.style.visibility = ''; zu = false; knopf.focus({ preventScroll: true }); };
+    const ende = () => {
+      fenster.close(); fertig(); knopf.style.visibility = ''; zu = false; knopf.focus({ preventScroll: true });
+      if (nochmal) { nochmal = false; oeffnen(); }
+    };
     if (ruhig.matches) return ende();
     zu = true;
     fertig();
-    bewege(false).then(ende, ende);
+    try { bewege(false).then(ende, ende); } catch { ohneBewegung(); ende(); }
   };
   knopf.addEventListener('click', oeffnen);
   fenster.querySelector('button').addEventListener('click', schliessen);
-  fenster.addEventListener('click', e => { if (e.target === fenster) schliessen(); });
+  const trifft = (e, el) => { const r = el.getBoundingClientRect(); return e.clientX >= r.left && e.clientX <= r.right && e.clientY >= r.top && e.clientY <= r.bottom; };
+  fenster.addEventListener('click', e => {
+    // Klick auf „Kontakt“, während sich das Fenster noch schließt: danach gleich wieder öffnen
+    if (zu) { if (trifft(e, knopf)) nochmal = true; return; }
+    // Klick neben das Fenster schließt es; der zweite Klick eines Doppelklicks auf „Kontakt“ zählt nicht
+    if (e.target === fenster && !trifft(e, fenster) && performance.now() - offenSeit > 500) schliessen();
+  });
   fenster.addEventListener('cancel', e => { e.preventDefault(); schliessen(); });
 
   // Menü auf dem Handy

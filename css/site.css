@@ -169,6 +169,7 @@ h1,h2,h3{font-family:var(--titel);font-weight:500;line-height:1.07;letter-spacin
 /* Kontakt: immer sichtbar */
 .kontakt{position:fixed;right:24px;top:calc(50% + 103px);z-index:5;width:116px;height:44px;border:0;border-radius:10px;background:var(--braun);color:var(--papier);font:500 15px/1 var(--text);cursor:pointer;white-space:pre}
 .kontakt:hover{background:#573e29}
+html.zeiger .kontakt:focus-visible,html.zeiger dialog button:focus-visible{outline:none}
 dialog{margin:auto;width:456px;padding:0;border:0;border-radius:18px;background:var(--papier);color:var(--tinte);box-shadow:0 18px 48px #291f173d;overflow:hidden}
 dialog:focus-visible{outline:none}
 dialog::backdrop{background:#29211c4a}
